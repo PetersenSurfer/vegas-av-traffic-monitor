@@ -539,28 +539,6 @@
         ]
       },
       "properties": {
-        "id": "tm-1kAYvN_IGAGtEq4",
-        "title": "The Wizard of Oz at Sphere",
-        "venue": "Sphere",
-        "type": "TIMED_EVENT",
-        "severity": "MODERATE",
-        "geonet_proximity": "110 m from geonet",
-        "source": "Ticketmaster Live",
-        "pudo_status": "Sands Porte-Cochere Queue",
-        "ped_density": "Manhattan St Crosswalk Wave",
-        "detour": "Reroute via Paradise Rd or Howard Hughes Pkwy."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -115.1642896,
-          36.1207267
-        ]
-      },
-      "properties": {
         "id": "tm-169Zk8skbZA2vuFu",
         "title": "The Wizard of Oz at Sphere",
         "venue": "Sphere",
@@ -649,7 +627,7 @@
         ]
       },
       "properties": {
-        "id": "tm-1avjZ_d7_J8Zdu58",
+        "id": "tm-17AYv0G6ulhbNka",
         "title": "The Wizard of Oz at Sphere",
         "venue": "Sphere",
         "type": "TIMED_EVENT",
