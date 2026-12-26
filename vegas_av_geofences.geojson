@@ -693,7 +693,7 @@
         ]
       },
       "properties": {
-        "id": "tm-16vjZ_d7_G7ROVn",
+        "id": "tm-1A9ZkuPGkdxYafU",
         "title": "The Wizard of Oz at Sphere",
         "venue": "Sphere",
         "type": "TIMED_EVENT",
@@ -848,6 +848,28 @@
       },
       "properties": {
         "id": "tm-1A9ZkffGkePg5xA",
+        "title": "The Wizard of Oz at Sphere",
+        "venue": "Sphere",
+        "type": "TIMED_EVENT",
+        "severity": "MODERATE",
+        "geonet_proximity": "110 m from geonet",
+        "source": "Ticketmaster Live",
+        "pudo_status": "Sands Porte-Cochere Queue",
+        "ped_density": "Manhattan St Crosswalk Wave",
+        "detour": "Reroute via Paradise Rd or Howard Hughes Pkwy."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.1642896,
+          36.1207267
+        ]
+      },
+      "properties": {
+        "id": "tm-1A9ZkffGkeVhqQD",
         "title": "The Wizard of Oz at Sphere",
         "venue": "Sphere",
         "type": "TIMED_EVENT",
@@ -3290,7 +3312,7 @@
       },
       "properties": {
         "id": "tm-1Ad0Z_eGkSbs5if",
-        "title": "Alonzo Bodden",
+        "title": "Comedy Cellar (Las Vegas)",
         "venue": "Comedy Cellar at Rio Las Vegas",
         "type": "TIMED_EVENT",
         "severity": "MODERATE",
@@ -3334,7 +3356,7 @@
       },
       "properties": {
         "id": "tm-1Ad0Z_eGkSbnDiZ",
-        "title": "Alonzo Bodden",
+        "title": "Comedy Cellar (Las Vegas)",
         "venue": "Comedy Cellar at Rio Las Vegas",
         "type": "TIMED_EVENT",
         "severity": "MODERATE",
@@ -3356,7 +3378,7 @@
       },
       "properties": {
         "id": "tm-1Ad0Z_eGkSbc5iG",
-        "title": "Alonzo Bodden",
+        "title": "Comedy Cellar (Las Vegas)",
         "venue": "Comedy Cellar at Rio Las Vegas",
         "type": "TIMED_EVENT",
         "severity": "MODERATE",
@@ -3378,7 +3400,7 @@
       },
       "properties": {
         "id": "tm-1Ad0Z_eGkSbmli2",
-        "title": "Alonzo Bodden",
+        "title": "Comedy Cellar (Las Vegas)",
         "venue": "Comedy Cellar at Rio Las Vegas",
         "type": "TIMED_EVENT",
         "severity": "MODERATE",
@@ -3400,7 +3422,7 @@
       },
       "properties": {
         "id": "tm-1Ad0Z_4GkBlz1SH",
-        "title": "Alonzo Bodden",
+        "title": "Comedy Cellar (Las Vegas)",
         "venue": "Comedy Cellar at Rio Las Vegas",
         "type": "TIMED_EVENT",
         "severity": "MODERATE",
@@ -3422,7 +3444,7 @@
       },
       "properties": {
         "id": "tm-1Ad0Z_4GkBlDQVv",
-        "title": "Alonzo Bodden",
+        "title": "Comedy Cellar (Las Vegas)",
         "venue": "Comedy Cellar at Rio Las Vegas",
         "type": "TIMED_EVENT",
         "severity": "MODERATE",
