@@ -363,28 +363,6 @@
         ]
       },
       "properties": {
-        "id": "espn-401893039",
-        "title": "\ud83c\udfd2 St. Louis Blues at Vegas Golden Knights",
-        "venue": "T-Mobile Arena",
-        "type": "TIMED_EVENT",
-        "severity": "CRITICAL",
-        "geonet_proximity": "83 m from geonet",
-        "source": "ESPN NHL Direct",
-        "pudo_status": "Valet Gate Throttled / Park Ave Blocked",
-        "ped_density": "Toshiba Plaza Heavy Foot Spillover",
-        "detour": "Avoid Toshiba Plaza / Frank Sinatra Dr. Use Dean Martin Way."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -115.1783,
-          36.1028
-        ]
-      },
-      "properties": {
         "id": "espn-401893059",
         "title": "\ud83c\udfd2 Colorado Avalanche at Vegas Golden Knights",
         "venue": "T-Mobile Arena",
@@ -583,28 +561,6 @@
         ]
       },
       "properties": {
-        "id": "tm-1A9ZkuPGkdYDntw",
-        "title": "The Wizard of Oz at Sphere",
-        "venue": "Sphere",
-        "type": "TIMED_EVENT",
-        "severity": "MODERATE",
-        "geonet_proximity": "110 m from geonet",
-        "source": "Ticketmaster Live",
-        "pudo_status": "Sands Porte-Cochere Queue",
-        "ped_density": "Manhattan St Crosswalk Wave",
-        "detour": "Reroute via Paradise Rd or Howard Hughes Pkwy."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -115.1642896,
-          36.1207267
-        ]
-      },
-      "properties": {
         "id": "tm-1A9ZkffGkePg5xA",
         "title": "The Wizard of Oz at Sphere",
         "venue": "Sphere",
@@ -703,28 +659,6 @@
         "pudo_status": "Sands Porte-Cochere Queue",
         "ped_density": "Manhattan St Crosswalk Wave",
         "detour": "Reroute via Paradise Rd or Howard Hughes Pkwy."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -115.1833,
-          36.0909
-        ]
-      },
-      "properties": {
-        "id": "tm-17AYv0G6G9NWBg3",
-        "title": "Las Vegas Bowl XXXV: USC v Ole Miss",
-        "venue": "Allegiant Stadium",
-        "type": "TIMED_EVENT",
-        "severity": "MODERATE",
-        "geonet_proximity": "120 m from geonet",
-        "source": "Ticketmaster Live",
-        "pudo_status": "Lot N / Dean Martin PUDO Only",
-        "ped_density": "Hacienda Bridge Pedestrian Wave (25k+ crossing)",
-        "detour": "Reroute via Valley View Blvd or I-15 South Collector."
       }
     },
     {
@@ -2536,28 +2470,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -115.164908,
-          36.113366
-        ]
-      },
-      "properties": {
-        "id": "tm-1kC8v00aGACeSZA",
-        "title": "BattleBots Destruct-A-Thon",
-        "venue": "BattleBots Arena Behind Horseshoe Las Vegas",
-        "type": "TIMED_EVENT",
-        "severity": "MODERATE",
-        "geonet_proximity": "Valley Metro Corridor",
-        "source": "Ticketmaster Live",
-        "pudo_status": "Standard Curbside PUDO",
-        "ped_density": "Local Foot Traffic",
-        "detour": "Reroute to outer arterials."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -115.17262,
           36.118379
         ]
@@ -4037,28 +3949,6 @@
         ]
       },
       "properties": {
-        "id": "tm-G5ezZbRBqc0pY",
-        "title": "Jabbawockeez",
-        "venue": "Jabbawockeez Theater at MGM Grand Hotel & Casino",
-        "type": "TIMED_EVENT",
-        "severity": "MODERATE",
-        "geonet_proximity": "Valley Metro Corridor",
-        "source": "Ticketmaster Live",
-        "pudo_status": "Standard Curbside PUDO",
-        "ped_density": "Local Foot Traffic",
-        "detour": "Reroute to outer arterials."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -115.17062,
-          36.101902
-        ]
-      },
-      "properties": {
         "id": "tm-G5ezZbRBqiVpm",
         "title": "Jabbawockeez",
         "venue": "Jabbawockeez Theater at MGM Grand Hotel & Casino",
@@ -5049,7 +4939,7 @@
         ]
       },
       "properties": {
-        "id": "tm-17AYv0G651iXAsy",
+        "id": "tm-1A9ZkpoGkeS51gz",
         "title": "Popovich Comedy Pet Theater",
         "venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
         "type": "TIMED_EVENT",
@@ -5071,7 +4961,7 @@
         ]
       },
       "properties": {
-        "id": "tm-1A9ZkpoGkeS51gz",
+        "id": "tm-1A9ZkpoGkeSGQUe",
         "title": "Popovich Comedy Pet Theater",
         "venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
         "type": "TIMED_EVENT",
@@ -6372,6 +6262,94 @@
         "id": "tm-G5ezZ_fQbu3MY",
         "title": "BGCC: Josh Sneed with Brandon Vestal & Paul Ogata",
         "venue": "Brad Garrett's Comedy Club",
+        "type": "TIMED_EVENT",
+        "severity": "MODERATE",
+        "geonet_proximity": "Valley Metro Corridor",
+        "source": "Ticketmaster Live",
+        "pudo_status": "Standard Curbside PUDO",
+        "ped_density": "Local Foot Traffic",
+        "detour": "Reroute to outer arterials."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.168696,
+          36.102906
+        ]
+      },
+      "properties": {
+        "id": "tm-G5ezZ_fQbCxMw",
+        "title": "BGCC: Mark Ellis with Dan Duvall & Jimmy McMurrin",
+        "venue": "Brad Garrett's Comedy Club",
+        "type": "TIMED_EVENT",
+        "severity": "MODERATE",
+        "geonet_proximity": "Valley Metro Corridor",
+        "source": "Ticketmaster Live",
+        "pudo_status": "Standard Curbside PUDO",
+        "ped_density": "Local Foot Traffic",
+        "detour": "Reroute to outer arterials."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.168696,
+          36.102906
+        ]
+      },
+      "properties": {
+        "id": "tm-G5ezZ_pp4AYc2",
+        "title": "BGCC: Mark Ellis with Dan Duvall & Jimmy McMurrin",
+        "venue": "Brad Garrett's Comedy Club",
+        "type": "TIMED_EVENT",
+        "severity": "MODERATE",
+        "geonet_proximity": "Valley Metro Corridor",
+        "source": "Ticketmaster Live",
+        "pudo_status": "Standard Curbside PUDO",
+        "ped_density": "Local Foot Traffic",
+        "detour": "Reroute to outer arterials."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.168696,
+          36.102906
+        ]
+      },
+      "properties": {
+        "id": "tm-G5ezZ_fQb2wMg",
+        "title": "BGCC: Brad Garrett with Dan Duvall",
+        "venue": "Brad Garrett's Comedy Club",
+        "type": "TIMED_EVENT",
+        "severity": "MODERATE",
+        "geonet_proximity": "Valley Metro Corridor",
+        "source": "Ticketmaster Live",
+        "pudo_status": "Standard Curbside PUDO",
+        "ped_density": "Local Foot Traffic",
+        "detour": "Reroute to outer arterials."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.167991,
+          36.10226
+        ]
+      },
+      "properties": {
+        "id": "tm-G5ezZ_KUBoftI",
+        "title": "Tape Face",
+        "venue": "Underground Theater at MGM Grand",
         "type": "TIMED_EVENT",
         "severity": "MODERATE",
         "geonet_proximity": "Valley Metro Corridor",
